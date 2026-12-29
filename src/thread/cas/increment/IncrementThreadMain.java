@@ -11,7 +11,7 @@ public class IncrementThreadMain {
 
     public static void main(String[] args) throws InterruptedException {
         test(new BasicInteger());
-//        test(new VolatileInteger());
+        test(new VolatileInteger());
 //        test(new SyncInteger());
 //        test(new MyAtomicInteger());
     }
